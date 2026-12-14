@@ -1,0 +1,8 @@
+{
+  "name": "yonseiro",
+  "version": "1.0.0",
+  "description": "연세로 — 연세대 미래캠퍼스 건의·청원 서버",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
